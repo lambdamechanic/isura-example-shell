@@ -38,5 +38,5 @@ target "agent-common" {
 target "agent-shell" {
   inherits   = ["agent-common"]
   dockerfile = "docker/agents/shell.Dockerfile"
-  tags       = ["isura-example-shell/agent-shell:latest"]
+  tags       = ["isura/agent-shell:latest"]
 }
