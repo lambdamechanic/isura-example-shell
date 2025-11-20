@@ -1,0 +1,9 @@
+target
+**/target
+.DS_Store
+.beads/beads.db
+.beads/*.meta.json
+.beads/beads.base.jsonl
+.beads/beads.left.jsonl
+.beads/beads.right.jsonl
+.beads/beads.merge.jsonl
